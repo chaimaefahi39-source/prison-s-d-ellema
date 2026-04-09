@@ -1,0 +1,65 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#cooperateBtn {
+    background: green;
+}
+
+#betrayBtn {
+    background: red;
+}
+
+#resetBtn {
+    background: gray;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+td, th {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.good {
+    color: green;
+}
+
+.bad {
+    color: red;
+}
+
+#history {
+    text-align: left;
+}

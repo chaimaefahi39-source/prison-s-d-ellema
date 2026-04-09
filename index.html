@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prisoner's Dilemma</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Prisoner's Dilemma</h1>
+
+<p>Choose to cooperate or betray. Your outcome depends on both choices.</p>
+
+<table>
+<tr>
+    <th></th>
+    <th>Computer Cooperates</th>
+    <th>Computer Betrays</th>
+</tr>
+<tr>
+    <th>You Cooperate</th>
+    <td>3 / 3</td>
+    <td>0 / 5</td>
+</tr>
+<tr>
+    <th>You Betray</th>
+    <td>5 / 0</td>
+    <td>1 / 1</td>
+</tr>
+</table>
+
+<button id="cooperateBtn">Cooperate</button>
+<button id="betrayBtn">Betray</button>
+<button id="resetBtn">Reset</button>
+
+<p>Round: <span id="round">0</span></p>
+<p>You chose: <span id="playerChoice">-</span></p>
+<p>Computer chose: <span id="computerChoice">-</span></p>
+
+<p id="resultMsg"></p>
+
+<p>Your Score: <span id="playerScore">0</span></p>
+<p>Computer Score: <span id="computerScore">0</span></p>
+
+<h3>History</h3>
+<ul id="history"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
